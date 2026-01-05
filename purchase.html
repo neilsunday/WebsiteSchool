@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="purchase.css" />
+    <title>Purchase - Guarias</title>
+  </head>
+  <body>
+    <header>
+      <div class="isi">
+        <div class="brand">
+          <img src="img/download.png" alt="Guarias" />
+          <span class="brand-text">Guarias</span>
+        </div>
+
+        <div class="navbar">
+          <nav class="navigation">
+            <ul class="navigate">
+              <li><a href="modern.html">Home</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="purchase-container">
+        <h1 id="page-title">Purchase</h1>
+
+        <div class="product-section" id="the-way-of-life">
+          <div class="purchase-details">
+            <div class="product-preview">
+              <img src="img/n1.jpg" alt="The way of life" />
+            </div>
+            <div class="product-info">
+              <div class="product-title">The way of life</div>
+              <div class="product-price">11,000 PHP</div>
+              <p>Original modern artwork sized and framed on request.</p>
+            </div>
+          </div>
+
+          <form class="checkout-form" method="post" action="#">
+            <label for="buyer-name-1">Full name</label>
+            <input id="buyer-name-1" name="name" required />
+
+            <label for="buyer-email-1">Email</label>
+            <input id="buyer-email-1" type="email" name="email" required />
+
+            <label for="buyer-address-1">Shipping address</label>
+            <textarea
+              id="buyer-address-1"
+              name="address"
+              rows="3"
+              required
+            ></textarea>
+
+            <input type="hidden" name="product_title" value="The way of life" />
+            <input type="hidden" name="product_price" value="11000" />
+
+            <button type="submit">Confirm Purchase</button>
+          </form>
+        </div>
+
+        <div class="product-section" id="the-lonely-guitarist">
+          <div class="purchase-details">
+            <div class="product-preview">
+              <img src="img/n2.png" alt="The Lonely Guitarist" />
+            </div>
+            <div class="product-info">
+              <div class="product-title">The Lonely Guitarist</div>
+              <div class="product-price">15,000 PHP</div>
+              <p>Limited edition print signed by the artist.</p>
+            </div>
+          </div>
+
+          <form class="checkout-form" method="post" action="#">
+            <label for="buyer-name-2">Full name</label>
+            <input id="buyer-name-2" name="name" required />
+
+            <label for="buyer-email-2">Email</label>
+            <input id="buyer-email-2" type="email" name="email" required />
+
+            <label for="buyer-address-2">Shipping address</label>
+            <textarea
+              id="buyer-address-2"
+              name="address"
+              rows="3"
+              required
+            ></textarea>
+
+            <input
+              type="hidden"
+              name="product_title"
+              value="The Lonely Guitarist"
+            />
+            <input type="hidden" name="product_price" value="15000" />
+
+            <button type="submit">Confirm Purchase</button>
+          </form>
+        </div>
+
+        <div class="product-section" id="unconscious-man">
+          <div class="purchase-details">
+            <div class="product-preview">
+              <img src="img/n3.png" alt="Unconscious Man" />
+            </div>
+            <div class="product-info">
+              <div class="product-title">Unconscious Man</div>
+              <div class="product-price">13,000 PHP</div>
+              <p>
+                One of akind piece; shipped with certificate of authenticity.
+              </p>
+            </div>
+          </div>
+
+          <form class="checkout-form" method="post" action="#">
+            <label for="buyer-name-3">Full name</label>
+            <input id="buyer-name-3" name="name" required />
+
+            <label for="buyer-email-3">Email</label>
+            <input id="buyer-email-3" type="email" name="email" required />
+
+            <label for="buyer-address-3">Shipping address</label>
+            <textarea
+              id="buyer-address-3"
+              name="address"
+              rows="3"
+              required
+            ></textarea>
+
+            <input type="hidden" name="product_title" value="Unconscious Man" />
+            <input type="hidden" name="product_price" value="13000" />
+
+            <button type="submit">Confirm Purchase</button>
+          </form>
+        </div>
+
+        <div class="product-section" id="cigarettes-addiction">
+          <div class="purchase-details">
+            <div class="product-preview">
+              <img src="img/n4.png" alt="Cigarettes Addiction" />
+            </div>
+            <div class="product-info">
+              <div class="product-title">Cigarettes Addiction</div>
+              <div class="product-price">9,000 PHP</div>
+              <p>Small format print, ideal for intimate spaces.</p>
+            </div>
+          </div>
+
+          <form class="checkout-form" method="post" action="#">
+            <label for="buyer-name-4">Full name</label>
+            <input id="buyer-name-4" name="name" required />
+
+            <label for="buyer-email-4">Email</label>
+            <input id="buyer-email-4" type="email" name="email" required />
+
+            <label for="buyer-address-4">Shipping address</label>
+            <textarea
+              id="buyer-address-4"
+              name="address"
+              rows="3"
+              required
+            ></textarea>
+
+            <input
+              type="hidden"
+              name="product_title"
+              value="Cigarettes Addiction"
+            />
+            <input type="hidden" name="product_price" value="9000" />
+
+            <button type="submit">Confirm Purchase</button>
+          </form>
+        </div>
+
+        <div class="intro">
+          <p>
+            Select a product from the Modern gallery to begin purchase, or
+            choose below:
+          </p>
+          <ul>
+            <li><a href="#the-way-of-life">The way of life — 11,000 PHP</a></li>
+            <li>
+              <a href="#the-lonely-guitarist"
+                >The Lonely Guitarist — 15,000 PHP</a
+              >
+            </li>
+            <li><a href="#unconscious-man">Unconscious Man — 13,000 PHP</a></li>
+            <li>
+              <a href="#cigarettes-addiction"
+                >Cigarettes Addiction — 9,000 PHP</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2024 Guarias. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
